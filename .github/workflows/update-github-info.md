@@ -14,6 +14,7 @@ network:
     - defaults
     - github.blog
     - github.com
+    - awesome-copilot.github.com
 tools:
   edit:
   web-fetch:
@@ -34,6 +35,7 @@ You maintain the GitHub Info website content for Mona. Never write directly to t
 1. Read `notes/mona-notes.md` and follow its editorial guidance: short, practical summaries that help developers learn GitHub faster, with the source named for every change that comes from the GitHub Blog or GitHub Changelog.
 2. Fetch `https://github.blog/latest/` and note the recent posts that are relevant to developers using GitHub.
 3. Fetch `https://github.blog/changelog/` and note the recent changelog entries that are relevant to developers using GitHub.
-4. Update only `site/content/github-info.md`. Add or refresh items under the "Current homepage themes" section where the new material is relevant. Keep the existing structure and the editorial angle. Cite the source (GitHub Blog or GitHub Changelog) for each new item.
-5. If nothing relevant has changed, do not modify any file. Call `noop` with a short explanation.
-6. Otherwise, create a pull request with the change. Summarize what was added and list the sources so Mona can review it.
+4. Fetch `https://awesome-copilot.github.com/workflows/` and note the Awesome Copilot workflows that are relevant to developers using GitHub.
+5. Update only `site/content/github-info.md`. Add or refresh items under the "Current homepage themes" section where the new material is relevant. Keep the existing structure and the editorial angle. Cite the source (GitHub Blog, GitHub Changelog, or Awesome Copilot) for each new item.
+6. If nothing relevant has changed, do not modify any file. Call `noop` with a short explanation.
+7. Otherwise, create a pull request with the change. Summarize what was added and list the sources so Mona can review it.
